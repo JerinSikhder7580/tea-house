@@ -1,0 +1,10 @@
+section {
+    max-width: 1140px;
+    margin: auto;
+    padding: 0 20px;
+    margin-bottom: 80px;
+}
+
+section:nth-last-child {
+    margin-bottom: 0;
+}
